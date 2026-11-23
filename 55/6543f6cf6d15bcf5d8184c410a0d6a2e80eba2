@@ -1,0 +1,24 @@
+package.json
+  s_c9adca26d0ea43::t_afaf2ed00cdf1e 93,101
+  s_c9adca26d0ea43::t_87d7b3f329d879 10,13-14,47-49,75,78,89,104-105
+build/check-d3.cjs
+  s_c9adca26d0ea43::t_142071a2abe468 1-26
+build/d3.cjs
+  s_c9adca26d0ea43::t_c1009cabf02b6a 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "556543f6cf6d15bcf5d8184c410a0d6a2e80eba2",
+  "prompts": {},
+  "sessions": {
+    "s_c9adca26d0ea43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a9dc-83bf-7442-bb03-49bf8f93d121",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "konstjar <user@example.com>"
+    }
+  }
+}
