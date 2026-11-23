@@ -84,7 +84,7 @@
 		<div class="chartContainer" data-bind="css: classes('chartContainer')">
 			<button title="Export image" data-bind="css: classes('export-button'), click: $component.export"><i class="far fa-file-image"></i></button>
 			<button title="Export SVG" data-bind="css: classes('exportSvg-button'), click: $component.exportSvg"><i class="fas fa-file-download"></i></button>
-			<div class="evidenceVisualization" id="entropyByDate" />
+			<div class="evidenceVisualization" id="entropyByDate"></div>
 		</div>
 	</div>
 </div>
@@ -1338,14 +1338,14 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilPersonAndExposureBaseline.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilPersonAndExposureBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilPersonAndExposureBaseline.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilPersonAndExposureBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-persons-exposure params="{
 					window: costUtilConst.windowType.baseline,
 					source: $component.reportSourceKey(),
 					cohortId: $component.reportCohortDefinitionId(),
-				}"/>
+				}"></cost-utilization-persons-exposure>
 			</div>
 		</div>
 	</div>
@@ -1355,14 +1355,14 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilPersonAndExposureCohort.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilPersonAndExposureCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilPersonAndExposureCohort.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilPersonAndExposureCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-persons-exposure params="{
 					window: costUtilConst.windowType.atrisk,
 					source: $component.reportSourceKey(),
 					cohortId: $component.reportCohortDefinitionId(),
-				}"/>
+				}"></cost-utilization-persons-exposure>
 			</div>
 		</div>
 	</div>
@@ -1372,7 +1372,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilVisitRecordsBaseline.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitRecordsBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilVisitRecordsBaseline.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitRecordsBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1380,7 +1380,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.baseline,
 					visitStat: costUtilConst.visitStat.occurrence,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1390,7 +1390,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilVisitDatesBaseline.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitDatesBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilVisitDatesBaseline.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitDatesBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1398,7 +1398,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.baseline,
 					visitStat: costUtilConst.visitStat.visitdate,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1408,7 +1408,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilCareSiteDatesBaseline.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilCareSiteDatesBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilCareSiteDatesBaseline.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilCareSiteDatesBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1416,7 +1416,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.baseline,
 					visitStat: costUtilConst.visitStat.caresitedate,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1426,7 +1426,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilVisitRecordsCohort.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitRecordsCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilVisitRecordsCohort.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitRecordsCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1434,7 +1434,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.atrisk,
 					visitStat: costUtilConst.visitStat.occurrence,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1443,7 +1443,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilVisitDatesCohort.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitDatesCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilVisitDatesCohort.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilVisitDatesCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1451,7 +1451,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.atrisk,
 					visitStat: costUtilConst.visitStat.visitdate,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1460,7 +1460,7 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilCareSiteDatesCohort.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilCareSiteDatesCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilCareSiteDatesCohort.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilCareSiteDatesCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-visit-util params="{
@@ -1468,7 +1468,7 @@
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.atrisk,
 					visitStat: costUtilConst.visitStat.caresitedate,
-				}"/>
+				}"></cost-utilization-visit-util>
 			</div>
 		</div>
 	</div>
@@ -1477,14 +1477,14 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilDrugBaseline.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilDrugBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilDrugBaseline.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilDrugBaseline) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-drug-util params="{
 					source: $component.reportSourceKey(),
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.baseline,
-				}"/>
+				}"></cost-utilization-drug-util>
 			</div>
 		</div>
 	</div>
@@ -1493,14 +1493,14 @@
 	<div class="report">
 		<div class="panel panel-primary">
 			<div class="panel-heading">
-				<span data-bind="text: visualizationPacks.healthcareUtilDrugCohort.name" /><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilDrugCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
+				<span data-bind="text: visualizationPacks.healthcareUtilDrugCohort.name"></span><i data-bind="click:function(){ setHelpContent(visualizationPacks.healthcareUtilDrugCohort) }" data-toggle="modal" data-target="#helpModal" class="fa fa-question-circle pull-right"></i>
 			</div>
 			<div class="panel-body">
 				<cost-utilization-drug-util params="{
 					source: $component.reportSourceKey(),
 					cohortId: $component.reportCohortDefinitionId(),
 					window: costUtilConst.windowType.atrisk,
-				}"/>
+				}"></cost-utilization-drug-util>
 			</div>
 		</div>
 	</div>

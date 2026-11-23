@@ -48,7 +48,7 @@
             <!-- Import -->
             <div data-bind="if: wizardStep() === WIZARD_STEPS.IMPORT">
                 <div data-bind="css: classes('loader'), visible: loading()">
-                    <loading params="status: 'loading'" />
+                    <loading params="status: 'loading'"></loading>
                 </div>
                 <div data-bind="css: classes({extra: ['padded']}), ifnot: loading()">
 
@@ -122,7 +122,7 @@
             <div data-bind="css: classes({extra: 'padded'})">
                 <step-header params="header: stepMessage"></step-header>
                 <div data-bind="css: classes('loader'), visible: loading()">
-                    <loading params="status:'loading'" />
+                    <loading params="status:'loading'"></loading>
                 </div>
                 <div data-bind="if: !loading(), css: classes('finish')">
                     <span data-bind="text: ko.i18n('configuration.userImport.wizard.finalPage.message', 'Import of users was finished.')"></span>

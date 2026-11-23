@@ -34,14 +34,14 @@
 				<col />
 			</colgroup>
 			<tr data-bind="if: DateAdjustment() != null, visible: DateAdjustment() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('DateAdjustment') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('DateAdjustment') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span data-bind="text: ko.i18n('components.conditionDose.attributeText_13', 'with date adjustment:')"></span>
 					<date-adjustment params="DateAdjustment: DateAdjustment"></date-adjustment>
 				</td>
 			</tr>
 			<tr data-bind="if: First() != null, visible: First() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('First') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('First') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<div
 						data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_2', 'for the first time in the person\'s history')">
@@ -49,7 +49,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: EraStartDate() != null, visible: EraStartDate() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('EraStartDate') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('EraStartDate') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_3', 'era start is:')"></span>
 
@@ -57,7 +57,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: EraEndDate() != null, visible: EraEndDate() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('EraEndDate') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('EraEndDate') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_4', 'era end is:')"></span>
 
@@ -65,7 +65,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: Unit() != null, visible: Unit() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('Unit') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('Unit') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<div>
 						<span data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_5', 'with Unit:')"></span>
@@ -75,7 +75,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: UnitCS() != null, visible: UnitCS() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('UnitCS') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('UnitCS') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<div>
 						<span data-bind="text: ko.i18n('components.cohortCriteria.unitCS', 'with unit concept')"></span>
@@ -87,7 +87,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: DoseValue() != null, visible: DoseValue() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('GapDays') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('GapDays') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_6', 'with dose value')"></span>
 
@@ -95,7 +95,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: EraLength() != null, visible: EraLength() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('EraLength') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('EraLength') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_7', 'with era length')"></span>
 
@@ -103,7 +103,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: AgeAtStart() != null, visible: AgeAtStart() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('AgeAtStart') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('AgeAtStart') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span
 						data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_8', 'with age in years at era start')"></span>
@@ -112,7 +112,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: AgeAtEnd() != null, visible: AgeAtEnd() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('AgeAtEnd') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('AgeAtEnd') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<span
 						data-bind="text: ko.i18n('components.conditionDose.conditionDoseText_9', 'with age in years at era end')"></span>
@@ -121,7 +121,7 @@
 				</td>
 			</tr>
 			<tr data-bind="if: Gender() != null, visible: Gender() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('Gender') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('Gender') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td>
 					<div>
 						<span
@@ -134,7 +134,7 @@
 			</tr>
 		</tr>
 		<tr data-bind="if: GenderCS() != null, visible: GenderCS() != null">
-			<td><i data-bind="click: function() { $component.removeCriterion('GenderCS') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+			<td><i data-bind="click: function() { $component.removeCriterion('GenderCS') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 			<td>
 				<div>
 					<span data-bind="text: ko.i18n('components.cohortCriteria.genderCS', 'with gender conept')"></span>
@@ -146,7 +146,7 @@
 			</td>
 		</tr>
 		<tr data-bind="if: CorrelatedCriteria() != null, visible: CorrelatedCriteria() != null">
-				<td><i data-bind="click: function() { $component.removeCriterion('CorrelatedCriteria') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" /></td>
+				<td><i data-bind="click: function() { $component.removeCriterion('CorrelatedCriteria') }, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i></td>
 				<td style="background-color: white">
 					<criteria-group
 						params="{expression: $component.expression, group: CorrelatedCriteria, indexMessage: $component.indexMessage}">

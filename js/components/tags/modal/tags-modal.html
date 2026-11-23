@@ -35,7 +35,7 @@
                     language: ko.i18n('datatable.language')
                 },
             }
-        "/>
+        "></table>
 
         <div data-bind="if: tagsInGroupList().length > 0">
             <label data-bind="css: classes('tag-list-label')">
@@ -54,7 +54,7 @@
                         language: ko.i18n('datatable.language')
                     },
                 }
-            "/>
+            "></table>
         </div>
 
         <div data-bind="if: groupsForCustomTags().length > 0">
@@ -67,7 +67,7 @@
                         class="form-control"
                         data-bind="placeholder: ko.i18n('components.tags.tagNamePlaceholder', 'Tag name'), textInput: newCustomTagName">
                 <span class="input-group-btn">
-                    <select class="form-control groups-dropdown" data-bind="options: groupsForCustomTags, optionsText: 'name', optionsValue: 'id', value: newCustomTagGroup" />
+                    <select class="form-control groups-dropdown" data-bind="options: groupsForCustomTags, optionsText: 'name', optionsValue: 'id', value: newCustomTagGroup"></select>
                 </span>
                 <span class="input-group-btn">
                     <button class="btn btn-primary" type="button" data-bind="click: createNewCustomTag, attr: { disabled: !(newCustomTagName() && newCustomTagName().length) }, text: ko.i18n('components.tags.createAndAssign', 'Create and assign')"></button>

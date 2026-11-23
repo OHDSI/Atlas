@@ -117,7 +117,7 @@
 							</div>
 							<ul class="list-group">
 								<li class="list-group-item" data-bind="foreach:$component.drugLabelExistsIsTrue">
-									<a data-bind="text:$data.conceptName, attr: {href: '#/concept/' + $data.conceptId, title: $data.conceptName}" target="_blank" /><span data-bind="if:($index() < $component.drugLabelExistsIsTrue().length - 1)">,</span>
+									<a data-bind="text:$data.conceptName, attr: {href: '#/concept/' + $data.conceptId, title: $data.conceptName}" target="_blank"></a><span data-bind="if:($index() < $component.drugLabelExistsIsTrue().length - 1)">,</span>
 								</li>
 							</ul>
 						</div>
@@ -129,7 +129,7 @@
 								(<span data-bind="text: $component.drugLabelExistsIsFalse().length"></span>)
 							</div>
 							<li class="list-group-item" data-bind="foreach:$component.drugLabelExistsIsFalse">
-								<a data-bind="text:$data.conceptName, attr: {href: '#/concept/' + $data.conceptId, title: $data.conceptName}" target="_blank" /><span data-bind="if:($index() < $component.drugLabelExistsIsTrue().length - 1)">,</span>
+								<a data-bind="text:$data.conceptName, attr: {href: '#/concept/' + $data.conceptId, title: $data.conceptName}" target="_blank"></a><span data-bind="if:($index() < $component.drugLabelExistsIsTrue().length - 1)">,</span>
 							</li>
 						</div>				
 					</div>

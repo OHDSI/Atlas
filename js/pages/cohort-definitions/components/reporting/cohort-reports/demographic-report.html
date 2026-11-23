@@ -125,8 +125,7 @@
                                     tooltip: $component.tooltipBuilder
                                 },
                                 chartName: `${$component.analysisTitle($data)}`,
-                                reportName: `characterization_${$component.characterizationId()}_execution_${$component.executionId()}`"
-                            />
+                                reportName: `characterization_${$component.characterizationId()}_execution_${$component.executionId()}`"></scatterplot>
                         </div>
                     <div class="characterization-results-boxplot-container">
                         <div data-bind="css: $component.classes('chart-wrapper')">
@@ -136,8 +135,7 @@
                                         format: {
                                             valueFormatter: v => v,
                                             boxHeight: 40,
-                                        }"
-                            />
+                                        }"></split-boxplot>
                         </div>
                     </div>
                     <div class="characterization-results-container">
@@ -149,8 +147,7 @@
                                                 format: {
                                                     valueFormatter: v => v,
                                                     boxHeight: 40,
-                                                }"
-                                />
+                                                }"></horizontal-boxplot>
                             </div>
                         </div>
                         <div class="characterization-results-legend-container">

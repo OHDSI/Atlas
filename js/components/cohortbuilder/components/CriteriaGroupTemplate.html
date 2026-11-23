@@ -31,7 +31,7 @@
 						<span contenteditable="true" class="numericInputField dropdown"
 							data-bind="htmlValue: group().Count.numeric(),
 							             eventType:'blur',
-							             ko_autocomplete: { value: group().Count, source: $component.groupCountOptions(), minLength: 0, maxShowItems: 10, scroll: true }" />
+							             ko_autocomplete: { value: group().Count, source: $component.groupCountOptions(), minLength: 0, maxShowItems: 10, scroll: true }"></span>
 						<!-- /ko -->
 						<span
 							data-bind="text: ko.i18n('components.criteriaGroup.followingCriteria', 'of the following criteria:')"></span>
@@ -113,16 +113,16 @@
 									</span>
 
 									<span data-bind="text: ko.i18n('components.criteriaGroup.with','with')"></span>
-									<select data-bind="options: $component.options.occurrenceTypeOptions, optionsText: 'name', optionsValue: 'id', value: Occurrence.Type" />
+									<select data-bind="options: $component.options.occurrenceTypeOptions, optionsText: 'name', optionsValue: 'id', value: Occurrence.Type"></select>
 									<span contenteditable="true" class="numericInputField dropdown"
 												data-bind="htmlValue: Occurrence.Count.numeric(), 
 																	 eventType: 'blur', 
-																	 ko_autocomplete: { value: Occurrence.Count, source: $component.options.occurrenceCountOptions, minLength: 0, maxShowItems: 10, scroll: true }" />									
+																	 ko_autocomplete: { value: Occurrence.Count, source: $component.options.occurrenceCountOptions, minLength: 0, maxShowItems: 10, scroll: true }"></span>
 									<button data-bind="click: function() { Occurrence.IsDistinct(!Occurrence.IsDistinct())}, text: Occurrence.IsDistinct() ?
 															ko.i18n('components.criteriaGroup.usingDistinct','using distinct') :
 															ko.i18n('components.criteriaGroup.usingAll','using all')"></button>
 									<!-- ko if: !$data.Occurrence.IsDistinct() --> <span data-bind="text: ko.i18n('components.criteriaGroup.occurrencesOf','occurrences of:')"></span>  <!-- /ko -->
-									<!-- ko if: $data.Occurrence.IsDistinct() --> <select data-bind="options: $component.getDistinctOptions($data.Criteria), optionsText: 'name', optionsValue: 'id', value: $data.Occurrence.CountColumn" />  <!-- /ko -->
+									<!-- ko if: $data.Occurrence.IsDistinct() --> <select data-bind="options: $component.getDistinctOptions($data.Criteria), optionsText: 'name', optionsValue: 'id', value: $data.Occurrence.CountColumn"></select>  <!-- /ko -->
 								</div>
 								<div data-bind="component: {
 									name: $component.getCriteriaComponent($data.Criteria),
@@ -142,7 +142,7 @@
 									</cycle-toggle-input>
 									<!-- ko if: EndWindow -->
 									<div>
-										<i data-bind="click: $component.removeEndWindow, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times" />
+										<i data-bind="click: $component.removeEndWindow, title: ko.i18n('common.remove', 'Remove')" class="fa fa-times"></i>
 										<span data-bind="text:ko.i18n('components.criteriaGroup.and', 'and')"></span>
 										<cycle-toggle-input params="{value: EndWindow().UseEventEnd, options: $component.options.EventDateOptions}"></cycle-toggle-input>
 										<span data-bind="text:ko.i18n('components.criteriaGroup.between', 'between')"></span>

@@ -549,8 +549,7 @@
 								lengthMenu: tableOptions.lengthMenu,
 								rowClick: onSampleListRowClick,
 								language: ko.i18n('datatable.language')
-							}"
-							/>
+							}"></faceted-datatable>
 						</div>
 						<!-- A sample data table -->
 						<div data-bind="visible: $component.sampleSourceKey() && $component.selectedSampleId() && !$component.sampleDataLoading()">
@@ -562,8 +561,7 @@
 								pageLength: 15,
 								rowClick: onSampleDataClick,
 								language: ko.i18n('datatable.language')
-							}"
-							/>
+							}"></faceted-datatable>
 						</div>
 
 						<loading data-bind="visible: $component.sampleDataLoading()"></loading>

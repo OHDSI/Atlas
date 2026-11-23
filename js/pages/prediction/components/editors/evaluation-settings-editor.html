@@ -14,7 +14,7 @@
 <div class="input-group">
     <label data-bind="text: ko.i18n('predictions.editors.evaluationEditorText_3', 'The number of folds used in the cross validation:')"></label>
     <div class="input-group">
-        <span class="numericInputField dropdown" data-bind="contenteditableSwitch: isEditPermitted(), htmlValue: $component.runPlpArgs.nfold, eventType:'blur', ko_autocomplete: { value: $component.runPlpArgs.nfold, source: $component.options.nfoldOptions, minLength: 0, maxShowItems: 10, scroll: true }" />
+        <span class="numericInputField dropdown" data-bind="contenteditableSwitch: isEditPermitted(), htmlValue: $component.runPlpArgs.nfold, eventType:'blur', ko_autocomplete: { value: $component.runPlpArgs.nfold, source: $component.options.nfoldOptions, minLength: 0, maxShowItems: 10, scroll: true }"></span>
         <span data-bind="text: ko.i18n('predictions.editors.evaluationEditorText_4', 'folds')"></span>
     </div>
 </div>

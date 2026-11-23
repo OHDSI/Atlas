@@ -123,7 +123,7 @@ const settingsObject = {
 		"prism": "../node_modules/prismjs/prism",
 		"prismlanguages": "../node_modules/prismjs/components",
 		"papaparse": "../node_modules/papaparse/papaparse",
-		"js-cookie": "../node_modules/js-cookie/src/js.cookie",
+		"js-cookie": "../node_modules/js-cookie/dist/js.cookie",
 		"d3": "../node_modules/d3/build/d3",
 		"d3-tip": "../node_modules/d3-tip/dist/index",
 		"d3-slider": "assets/d3.slider",

@@ -1,3 +1,4 @@
+require('./check-html');
 const babel = require("@babel/core");
 const r = require("requirejs");
 require('html-document/lib/global');

@@ -43,7 +43,7 @@
         </div>
     </div>
     <div data-bind="css: classes('filter')">
-        <visualizations-filter-panel params="{ filterList: $component.filterList, live: true }"/>
+        <visualizations-filter-panel params="{ filterList: $component.filterList, live: true }"></visualizations-filter-panel>
     </div>
     <div data-bind="css: classes('report-section')">
         <div>
@@ -141,8 +141,7 @@
                                     tooltip: $component.tooltipBuilder
                                 },
                                 chartName: `${$component.analysisTitle($data)}`,
-                                reportName: `characterization_${$component.characterizationId()}_execution_${$component.executionId()}`"
-                            />
+                                reportName: `characterization_${$component.characterizationId()}_execution_${$component.executionId()}`"></scatterplot>
                         </div>
                     <!-- /ko -->
                     <!-- ko if: type === 'distribution' && data.length === 1 && cohorts.length === 2 -->
@@ -154,8 +153,7 @@
                                         format: {
                                             valueFormatter: v => v,
                                             boxHeight: 40,
-                                        }"
-                            />
+                                        }"></split-boxplot>
                         </div>
                     </div>
                     <!-- /ko -->
@@ -169,8 +167,7 @@
                                                 format: {
                                                     valueFormatter: v => v,
                                                     boxHeight: 40,
-                                                }"
-                                />
+                                                }"></horizontal-boxplot>
                             </div>
                         </div>
                         <div class="characterization-results-legend-container">
