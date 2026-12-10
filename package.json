@@ -7,7 +7,7 @@
     "prep": "npm i && npm run clean && npm run genversion",
     "clean": "rimraf ./js/assets/bundle && rimraf ./js/assets/fonts && rimraf ./js/assets/images",
     "build": "npm run prep && npm run build:dev",
-    "build:dev": "npm run build:d3 && node build/optimize.js && npm run compress",
+    "build:dev": "npm run build:d3 && node build/check-venn.cjs && node build/optimize.js && npm run compress",
     "build:docker": "npm run clean && npm run genversion && npm run build:dev && npm prune --production",
     "compress": "terser ./js/assets/bundle/bundle.js -o ./js/assets/bundle/bundle.js -c --source-map",
     "genversion": "genversion -s js/version/version.js && r_js -convert js/version js/ && rimraf js/version",
@@ -102,6 +102,9 @@
     "@ranfdev/deepobj": "1.0.4",
     "moment-timezone": "0.5.48",
     "rollup": "4.63.3",
-    "d3-color": "3.1.0"
+    "d3-color": "3.1.0",
+    "venn.js": {
+      "fmin": "0.0.4"
+    }
   }
 }
